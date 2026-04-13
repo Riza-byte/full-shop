@@ -1,0 +1,78 @@
+/* 1. Umumiy sozlamalar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Sayt kamida ekran bo'yi teng bo'ladi */
+}
+
+/* 2. Navbar qismi */
+.nav {
+    width: 100%;
+    display: flex; /* Faqat nav ichidagi elementlar yonma-yon bo'lishi uchun */
+    justify-content: space-between; /* Logo chapda, Linklar ongda */
+    align-items: center;
+    padding: 20px 60px;
+    background-color: white;
+}
+
+.nav h1 {
+    font-size: 24px;
+}
+
+.nav .a {
+    display: flex;
+    gap: 20px; /* Linklar orasidagi masofa */
+}
+
+.nav .a a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+}
+
+/* 3. Footer qismi */
+.footer {
+    margin-top: auto; /* Agar kontent kam bo'lsa, footerni pastga itaradi */
+    background-color: #e9e9e9;
+    padding: 40px 60px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+/* Footer ichidagi elementlar ustma-ust tushishi uchun column ishlatamiz */
+.footer-left, 
+.footer-center, 
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer-left p, .footer-left a,
+.footer-center a, .footer-column a {
+    font-size: 14px;
+    color: #000;
+    text-decoration: none;
+}
+
+.footer-left a {
+    text-decoration: underline;
+}
+
+.footer-right {
+    display: flex;
+    gap: 60px;
+}
